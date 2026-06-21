@@ -1,0 +1,2 @@
+# rith
+midterm internet programing
